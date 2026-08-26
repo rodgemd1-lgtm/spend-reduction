@@ -497,7 +497,8 @@ result = {
     "cancellation_targets": cancellation_targets,
 }
 
-with open("/Users/rig128gb/spend-reduction/data/bank-statement-analysis.json", "w") as f:
+with open(os.path.join(os.path.dirname(__file__), "bank-statement-analysis.json"), "w") as f:
     json.dump(result, f, indent=2)
 
-print(f"\nSaved to /Users/rig128gb/spend-reduction/data/bank-statement-analysis.json")
+_output_path = os.path.join(os.path.dirname(__file__), "bank-statement-analysis.json")
+print(f"\nSaved to {_output_path}")

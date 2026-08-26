@@ -180,5 +180,5 @@
     ]
   },
   "next_step": "Run with --execute to perform live Gmail scan.",
-  "output_path": "/Users/mikerodgers/rig-workspace/spend-reduction/gmail-audit/subscription_report.json"
+  "output_path": "gmail-audit/subscription_report.json"
 }
